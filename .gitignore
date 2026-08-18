@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Frida / instrumentation artifacts
+frida-*.log
+*.frida
+.reagent/
+
+# Reports & findings (never commit client data)
+reports/
+findings/
+*.pem
+*.cer
+*.crt
+burp*.jks
+
+# Target artifacts
+*.apk
+*.ipa
+decompiled/
+apktool-out/
+*.so
+*.dylib
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
